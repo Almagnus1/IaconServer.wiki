@@ -1,5 +1,7 @@
 Welcome to the IaconServer wiki!  
   
+Please report all issues in **Almagnus1/IaconClient**  
+  
 Note: **Almagnus1/IaconConfig** must be setup at **IaconServer\config** or the server will use default config for all mods.  This can cause unexpected issues.
   
 Server Update instructions:  
